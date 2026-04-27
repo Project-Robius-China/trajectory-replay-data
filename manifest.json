@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "default_profile": "cycling",
+  "default_dataset": "cycling/bikeride.gpx",
+  "datasets": [
+    {
+      "id": "cycling-bikeride",
+      "profile": "cycling",
+      "format": "gpx",
+      "path": "cycling/bikeride.gpx",
+      "name": "2019 BP USA #60 Ragged Point - Carmel",
+      "region": "California Big Sur, USA",
+      "size_bytes": 3390855,
+      "trkpt_count": 8234,
+      "time_range_iso8601": ["2019-10-22T14:36:00Z", "2019-10-23T01:27:08Z"],
+      "duration_seconds": 39068,
+      "fields": {
+        "required": ["lat", "lon", "time", "ele", "hr"],
+        "optional": ["cad", "power"]
+      },
+      "field_coverage": {
+        "hr_present_count": 8195,
+        "hr_missing_count": 39,
+        "cad_present_count": 8211,
+        "cad_missing_count": 23,
+        "power_present_count": 0
+      },
+      "ele_range_m": [-79.8, 299.4],
+      "max_speed_mps_derived": 11.7,
+      "license": "fixture verbatim from gpx-animator/gpx-animator (GPL-3.0); track recorded via Garmin Connect, retained as test fixture only",
+      "source_url": "https://raw.githubusercontent.com/gpx-animator/gpx-animator/master/src/test/resources/gpx/bikeride.gpx",
+      "sha256": "8f7e19b1b0d0dea0217950d2318e12c25811760430513c2153d27d25af375547"
+    }
+  ]
+}
